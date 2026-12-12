@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kino Online — проверка загрузки</title>
+<style>body{font:20px Arial,sans-serif;background:#161b24;color:#eef2f8;margin:32px;max-width:900px}button{font:inherit;padding:14px;background:#b8dcff;color:#102030;border:0;border-radius:6px;cursor:pointer}pre{white-space:pre-wrap;word-wrap:break-word;background:#242c39;padding:20px;line-height:1.5}a{color:#b8dcff}</style>
+<h1>Kino Online</h1>
+<p>Kino Online 0.4: небольшой проверенный каталог русскоязычных публикаций. ПК во время просмотра не нужен. Доступность YouTube и форматов видео зависит от телевизора и сети.</p>
+<p>Адрес для расширений: <a href="kino.js">kino.js</a>. Это JavaScript-файл, не адрес этой страницы.</p>
+<button id="check">Проверить файлы</button>
+<pre id="result" role="status">Нажмите кнопку. Проверка не меняет настройки Lampa.</pre>
+<p>Проверка подтверждает загрузку файлов, но не работу плеера. Если файлы доступны на телефоне, а на ТВ нет — проверьте адрес расширения, дату на ТВ, сеть и поддержку HTTPS. Не сбрасывайте все настройки Lampa.</p>
+<script>
+(function () {
+    'use strict';
+    var output = document.getElementById('result');
+    var button = document.getElementById('check');
+    button.onclick = function () {
+        output.textContent = '';
+        button.disabled = true;
+        var remaining = 2;
+        function check(file) {
+            var xhr = new XMLHttpRequest(), done = false;
+            function finish(message) {
+                if (done) return;
+                done = true;
+                window.clearTimeout(timer);
+                output.textContent += file + ': ' + message + '\n';
+                remaining--;
+                if (!remaining) button.disabled = false;
+            }
+            var timer = window.setTimeout(function () {finish('таймаут 15 секунд'); xhr.abort();}, 15000);
+            xhr.onreadystatechange = function () {
+                if (xhr.readyState !== 4) return;
+                if (xhr.status === 404) {finish('404 — файл отсутствует по этому пути'); return;}
+                if (xhr.status !== 200) {finish('HTTP ' + xhr.status + (xhr.status === 0 ? ' — сеть, TLS или CORS; это не подтверждённая 404' : '')); return;}
+                if (file === 'catalog.json') {
+                    try {
+                        var data = JSON.parse(xhr.responseText);
+                        if (data.schemaVersion !== 1 || !Array.isArray(data.sources) || !Array.isArray(data.entries)) throw new Error('schema');
+                        finish('200, каталог корректен; источников: ' + data.sources.length + ', записей: ' + data.entries.length);
+                    } catch (e) {finish('200, но JSON или схема некорректны');}
+                } else {
+                    if (/^\s*</.test(xhr.responseText)) {finish('200, но получен HTML вместо JavaScript'); return;}
+                    var version = xhr.responseText.match(/version:\s*'([^']+)'/);
+                    finish('200, ' + (xhr.getResponseHeader('Content-Type') || 'MIME неизвестен') + ', ' + (version ? 'версия ' + version[1] : 'другая или старая версия') + '; выполнение проверяется в Lampa');
+                }
+            };
+            xhr.onerror = function () {finish('сеть, TLS или CORS');};
+            try {xhr.open('GET', file + '?check=' + new Date().getTime(), true); xhr.send();}
+            catch (e) {finish('невозможно выполнить запрос');}
+        }
+        check('kino.js'); check('catalog.json');
+    };
+}());
+</script>
+</html>
