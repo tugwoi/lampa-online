@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "version": "0.4.0",
+  "sources": [
+    {
+      "id": "morevna",
+      "name": "Morevna / официальный YouTube",
+      "enabled": true,
+      "rightsBasis": "Официальные встроенные видеопубликации авторов; без извлечения потоков YouTube",
+      "permissionUrl": "https://morevnaproject.org/pepper-and-carrot/",
+      "allowedHosts": [
+        "www.youtube.com"
+      ]
+    },
+    {
+      "id": "commons",
+      "name": "Wikimedia Commons",
+      "enabled": true,
+      "rightsBasis": "CC BY-SA 4.0",
+      "permissionUrl": "https://morevnaproject.org/pepper-and-carrot/episode-6/",
+      "allowedHosts": [
+        "upload.wikimedia.org"
+      ]
+    },
+    {
+      "id": "mosfilm",
+      "name": "Мосфильм / официальный YouTube",
+      "enabled": true,
+      "rightsBasis": "Официальная встроенная публикация правообладателя; без извлечения потоков",
+      "permissionUrl": "https://www.mosfilm.ru/cinema/films/ivan-vasilevich-menyaet-professiyu/",
+      "allowedHosts": [
+        "www.youtube.com"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "cardId": "pepper-3",
+      "cardSource": "kino-curated",
+      "mediaType": "tv",
+      "sourceId": "morevna",
+      "title": "Пеппер и Морковка — выпуск 3",
+      "season": 1,
+      "episode": 3,
+      "year": 2017,
+      "reviewedTitles": [
+        "Pepper & Carrot",
+        "Пеппер и Морковка"
+      ],
+      "audioLanguages": [
+        "ru"
+      ],
+      "format": "youtube",
+      "url": "https://www.youtube.com/watch?v=ynNxFjTMDUY",
+      "voice": "Русская версия на сайте авторов",
+      "quality": "YouTube",
+      "permissionUrl": "https://morevnaproject.org/pepper-and-carrot/episode-3/",
+      "attribution": "Morevna Project; David Revoy; Николай Мамашев; озвучка Reanimedia",
+      "license": "Официальный встроенный плеер",
+      "licenseUrl": "https://morevnaproject.org/pepper-and-carrot/"
+    },
+    {
+      "cardId": "pepper-4",
+      "cardSource": "kino-curated",
+      "mediaType": "tv",
+      "sourceId": "morevna",
+      "title": "Пеппер и Морковка — выпуск 4",
+      "season": 1,
+      "episode": 4,
+      "year": 2017,
+      "reviewedTitles": [
+        "Pepper & Carrot",
+        "Пеппер и Морковка"
+      ],
+      "audioLanguages": [
+        "ru"
+      ],
+      "format": "youtube",
+      "url": "https://www.youtube.com/watch?v=Dnj7nLzhkjo",
+      "voice": "Русская версия на сайте авторов",
+      "quality": "YouTube",
+      "permissionUrl": "https://morevnaproject.org/pepper-and-carrot/episode-4/",
+      "attribution": "Morevna Project; David Revoy; Николай Мамашев; озвучка Reanimedia",
+      "license": "Официальный встроенный плеер",
+      "licenseUrl": "https://morevnaproject.org/pepper-and-carrot/"
+    },
+    {
+      "cardId": "pepper-5",
+      "cardSource": "kino-curated",
+      "mediaType": "tv",
+      "sourceId": "morevna",
+      "title": "Пеппер и Морковка — выпуск 5",
+      "season": 1,
+      "episode": 5,
+      "year": 2017,
+      "reviewedTitles": [
+        "Pepper & Carrot",
+        "Пеппер и Морковка"
+      ],
+      "audioLanguages": [
+        "ru"
+      ],
+      "format": "youtube",
+      "url": "https://www.youtube.com/watch?v=KkJP-ufZYuc",
+      "voice": "Русская версия на сайте авторов",
+      "quality": "YouTube",
+      "permissionUrl": "https://morevnaproject.org/pepper-and-carrot/episode-5/",
+      "attribution": "Morevna Project; David Revoy; Николай Мамашев; озвучка Reanimedia",
+      "license": "Официальный встроенный плеер",
+      "licenseUrl": "https://morevnaproject.org/pepper-and-carrot/"
+    },
+    {
+      "cardId": "pepper-6",
+      "cardSource": "kino-curated",
+      "mediaType": "tv",
+      "sourceId": "morevna",
+      "title": "Пеппер и Морковка — выпуск 6",
+      "season": 1,
+      "episode": 6,
+      "year": 2017,
+      "reviewedTitles": [
+        "Pepper & Carrot",
+        "Пеппер и Морковка"
+      ],
+      "audioLanguages": [
+        "ru"
+      ],
+      "format": "youtube",
+      "url": "https://www.youtube.com/watch?v=iY2cuLJHAAA",
+      "voice": "Русская версия на сайте авторов",
+      "quality": "YouTube",
+      "permissionUrl": "https://morevnaproject.org/pepper-and-carrot/episode-6/",
+      "attribution": "Morevna Project; David Revoy; Николай Мамашев; озвучка Reanimedia",
+      "license": "Официальный встроенный плеер",
+      "licenseUrl": "https://morevnaproject.org/pepper-and-carrot/"
+    },
+    {
+      "cardId": "morevna-3",
+      "cardSource": "kino-curated",
+      "mediaType": "tv",
+      "sourceId": "morevna",
+      "title": "Моревна — выпуск 3",
+      "season": 1,
+      "episode": 3,
+      "year": 2016,
+      "reviewedTitles": [
+        "Morevna",
+        "Моревна"
+      ],
+      "audioLanguages": [
+        "ru"
+      ],
+      "format": "youtube",
+      "url": "https://www.youtube.com/watch?v=tEnEItOSalc",
+      "voice": "Русская версия на сайте авторов",
+      "quality": "YouTube",
+      "permissionUrl": "https://morevnaproject.org/anime/episode-3/",
+      "attribution": "Morevna Project; режиссёр Константин Дмитриев; полные титры в видео",
+      "license": "CC BY-SA 4.0; официальный встроенный плеер",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "cardId": "morevna-4",
+      "cardSource": "kino-curated",
+      "mediaType": "tv",
+      "sourceId": "morevna",
+      "title": "Моревна — выпуск 4",
+      "season": 1,
+      "episode": 4,
+      "year": 2016,
+      "reviewedTitles": [
+        "Morevna",
+        "Моревна"
+      ],
+      "audioLanguages": [
+        "ru"
+      ],
+      "format": "youtube",
+      "url": "https://www.youtube.com/watch?v=Q4vCPUjsI_Y",
+      "voice": "Русская версия на сайте авторов",
+      "quality": "YouTube",
+      "permissionUrl": "https://morevnaproject.org/anime/episode-4/",
+      "attribution": "Morevna Project; режиссёр Константин Дмитриев; полные титры в видео",
+      "license": "CC BY-SA 4.0; официальный встроенный плеер",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "cardId": "pepper-6-direct",
+      "cardSource": "kino-curated",
+      "mediaType": "tv",
+      "sourceId": "commons",
+      "title": "Пеппер и Морковка — выпуск 6 (прямое видео)",
+      "season": 1,
+      "episode": 6,
+      "year": 2017,
+      "reviewedTitles": [
+        "Pepper & Carrot",
+        "Пеппер и Морковка"
+      ],
+      "audioLanguages": [
+        "ru"
+      ],
+      "format": "webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Morevna_Project_-_Pepper%26Carrot_%28animated_comic%29_-_Episode_6_-_The_Potion_Contest_%28Russian_variant%29.webm",
+      "voice": "Reanimedia, русская озвучка",
+      "quality": "1080p VP8 / Vorbis",
+      "permissionUrl": "https://commons.wikimedia.org/wiki/File:Morevna_Project_-_Pepper%26Carrot_(animated_comic)_-_Episode_6_-_The_Potion_Contest_(Russian_variant).webm",
+      "attribution": "Morevna Project; David Revoy; Николай Мамашев; музыка Grégoire Lourme; Reanimedia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "cardId": "ivan-1973",
+      "cardSource": "kino-curated",
+      "mediaType": "movie",
+      "sourceId": "mosfilm",
+      "title": "Иван Васильевич меняет профессию",
+      "year": 1973,
+      "reviewedTitles": [
+        "Иван Васильевич меняет профессию",
+        "Ivan Vasilyevich Changes His Profession",
+        "Ivan Vasilyevich Changes Occupation",
+        "Ivan Vasilievich: Back to the Future"
+      ],
+      "audioLanguages": [
+        "ru"
+      ],
+      "format": "youtube",
+      "url": "https://www.youtube.com/watch?v=TQ8onQu5QKY",
+      "voice": "Русский оригинал",
+      "quality": "YouTube",
+      "permissionUrl": "https://www.mosfilm.ru/cinema/films/ivan-vasilevich-menyaet-professiyu/",
+      "attribution": "Киноконцерн «Мосфильм»; режиссёр Леонид Гайдай, 1973",
+      "license": "Официальный встроенный плеер; права у правообладателя",
+      "licenseUrl": "https://www.mosfilm.ru/cinema/films/ivan-vasilevich-menyaet-professiyu/"
+    }
+  ]
+}
